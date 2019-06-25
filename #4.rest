@@ -1,12 +1,12 @@
+Inside the pages folder create a html page named moviePanel
+   Add the code below to the moviePanel.html:
 
- ##  Inside the pages folder create a html page named moviePanel
-   ###  Add the code below to the moviePanel.html:
-`<p>
-    <a href="#/">Back to Search</a>
-</p>
+<p><a href="#/">Back to Search</a></p>
 
 Search for {{ movie }} - total counts {{movieResult.total_results}}
+
 <hr />
+
 <div ng-repeat="m in movieResult.results" >
     <div class="row">
         <div class="col-md-6">
@@ -23,4 +23,4 @@ Search for {{ movie }} - total counts {{movieResult.total_results}}
             </div>
         </div>
     </div>
-</div>`
+</div>
