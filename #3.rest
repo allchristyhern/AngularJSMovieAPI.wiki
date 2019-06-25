@@ -1,0 +1,13 @@
+# Create new Folder named pages to your project 
+ ##  Inside the pages folder create a html page named home
+   ###  Add the code below to the home.html:
+
+<div class="row">
+   <div class="col-md-6 col-md-offset-3">
+      <h4>Movie search</h4>
+         <div class="form-group">
+            <input type="text" ng-model="movie" class="form-control" />
+         </div>
+            <a href="#/search" class="btn btn-primary">Get Results from TheMovieDB.org</a>
+    </div>
+</div>
