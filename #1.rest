@@ -1,8 +1,8 @@
-# Create an empty MVC project
-## Create a .js file named app 
- ###  Add code below:
+Create an empty MVC project
+  Create a .js file named app 
+    Add code below:
        
-`// MODULE
+// MODULE
 
 var moviePosterApp = angular.module('moviePosterApp', ['ngRoute', 'ngResource']);
 
@@ -52,5 +52,5 @@ moviePosterApp.controller('movieController', ['$scope', '$resource', 'movieServi
     $scope.movieResult = $scope.movieAPI.get({ query: $scope.movie, api_key: $scope.api_key });
     
     
-}]);`
+}]);
 
