@@ -1,1 +1,1 @@
-Welcome to the AngularJSMovieAPI wiki!
+To create this project please read the  wiki pages in numerical order.
